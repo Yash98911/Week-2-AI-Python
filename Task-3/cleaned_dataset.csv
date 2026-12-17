@@ -1,0 +1,21 @@
+order_id,customer,category,price,rating,stock
+1001,Aarav,Electronics,499.0,4.5,In Stock
+1002,Priya,Apparel,152.25,4.0,In Stock
+1003,Rohan,Home,129.5,4.29,Out of Stock
+1004,Ananya,Uncategorized,249.0,4.8,In Stock
+1005,Vikram,Electronics,799.0,3.9,In Stock
+1006,Neha,Home,89.0,4.2,Out of Stock
+1007,Kabir,Books,24.99,4.7,In Stock
+1008,Meera,Beauty,152.25,4.29,In Stock
+1009,Arjun,Electronics,1199.0,4.6,In Stock
+1010,Diya,Apparel,59.5,3.8,In Stock
+1011,Siddharth,Home,340.0,4.1,In Stock
+1012,Pooja,Uncategorized,175.0,4.4,Out of Stock
+1013,Rahul,Sports,85.0,4.29,In Stock
+1014,Kavya,Beauty,45.0,4.9,In Stock
+1015,Aditya,Electronics,152.25,4.3,Out of Stock
+1016,Sneha,Books,19.99,4.0,In Stock
+1017,Dev,Sports,210.0,3.7,In Stock
+1018,Tara,Uncategorized,152.25,4.5,In Stock
+1019,Karan,Apparel,95.0,4.2,Out of Stock
+1020,Isha,Electronics,650.0,4.29,In Stock
